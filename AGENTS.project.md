@@ -1,0 +1,13 @@
+This project is about building a coherent physics framework based on the (non-relativistic, non-quantum, non-linear) continuum mechanics of an all-pervading substance (the aether/pneuma/substrate).\
+The idea is to have:\
+- particles of the standard model to emerge as localized lumps of self-confined field energy, mathematically speaking, they have to emerge as soliton solution of an underlying non-linear, classical field theory (as in the research program initiated by Einsten, de Broglie, Schrödinger about a century ago).\
+- special relativistic effects (lenght contraction, time dilation, phase desynch along the direction of motion) attributed to the particles themselves emerging naturally from the field equations of motion the particles represent a solution of\
+- general relativistic effects (an effective non-flat spacetime metric for the propagation of both massive and massless particles) being induced by the inhomogeneity/anisotropy of the constitutive parameters and local flow of the aether/pneuma/substrate, which in turn are to be understood as a macroscopic, coarse-grained description of the microscopic statisical physics which is biased by the presence of energy lumps (gravity generation)\
+\
+The style of work is bottom-up (ontogenetic or Aristotelean): that is: starting from relatively simple mathematical-physical building blocks in the form of short essays, technical papers, mathematical-physical tutorials, technical notes, mathematical proofs, and the like; continuously improve the clarity of the formulation of the general theory.\
+\
+Some of the most important deliverables of this projects are visualization, animations, simulations in 1D, 2D, 3D, interactive or not, static or dynamic, which are mathematically and physically accurate and also aesthetically pleasing - this has the goal of stimulating the imagination, ingenuity, inspiration of the new generation of physicists, chemists, engineers, mathematicians, biologist, philosophers, and interested educated public about the new scientific, technological, philosophical possibilities that this new vision on already established physics/chemistry can provide.\
+\
+The methods and tools used should adapt to this broader scope.
+
+This conversation belongs to a Grok project. The project's files are mounted at `/workspace/artifacts` — look there for user-provided sources before concluding the workspace has no project files. Files written there persist to the project across conversations.
